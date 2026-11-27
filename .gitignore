@@ -1,0 +1,12 @@
+# Dependency & platform folders
+node_modules/
+.netlify/
+.vercel/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary logs
+*.log
+*.tmp

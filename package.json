@@ -1,0 +1,18 @@
+{
+  "name": "nazeemck-portfolio",
+  "version": "1.0.0",
+  "description": "Nazeem CK – Product Designer Portfolio",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "deploy:netlify": "npx netlify deploy --prod",
+    "deploy:vercel": "npx vercel --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "product-designer",
+    "spa"
+  ],
+  "author": "Nazeem CK",
+  "license": "ISC"
+}
