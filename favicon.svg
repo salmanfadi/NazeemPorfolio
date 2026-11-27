@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Squircle -->
+  <rect width="64" height="64" rx="16" fill="url(#bg)" stroke="#27272A" stroke-width="1.5"/>
+  <!-- Sleek Geometric Monogram 'N' -->
+  <path d="M19 46V18h6.5l13 19.5V18h6.5v28h-6.5L25.5 26.5V46H19z" fill="#FFFFFF"/>
+  <!-- Signature green status dot -->
+  <circle cx="49" cy="15" r="5" fill="#0E0E10"/>
+  <circle cx="49" cy="15" r="3.8" fill="#22C55E"/>
+</svg>
